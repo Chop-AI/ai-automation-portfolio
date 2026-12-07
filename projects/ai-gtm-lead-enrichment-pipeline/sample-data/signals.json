@@ -1,0 +1,32 @@
+{
+  "northwind.example": {
+    "tech": ["hubspot", "segment"],
+    "hiring": ["RevOps Manager"],
+    "news": ["Opened a second sales pod in March"]
+  },
+  "lumenfreight.example": {
+    "tech": ["salesforce"],
+    "hiring": ["Logistics Systems Lead"],
+    "news": ["Missed pickup alerts are still handled in a shared inbox"]
+  },
+  "pebble.example": {
+    "tech": ["notion"],
+    "hiring": [],
+    "news": ["A three-person studio taking project work"]
+  },
+  "harborclinic.example": {
+    "tech": [],
+    "hiring": [],
+    "news": ["Front desk still copies referrals into a spreadsheet"]
+  },
+  "kindredbank.example": {
+    "tech": ["salesforce"],
+    "hiring": ["Vendor Onboarding Manager"],
+    "news": ["New vendor reviews take two weeks"]
+  },
+  "gmail.example": {
+    "tech": [],
+    "hiring": [],
+    "news": ["A personal site with no company footprint"]
+  }
+}

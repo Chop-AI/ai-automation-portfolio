@@ -1,0 +1,7 @@
+company,domain,contact_name,email,title,industry,employees,source
+Northwind Analytics,northwind.example,Avery Stone,avery.stone@northwind.example,VP Sales,SaaS,180,website
+Lumen Freight,lumenfreight.example,Jordan Hale,jordan.hale@lumenfreight.example,Head of Operations,Logistics,420,webinar
+Pebble Studio,pebble.example,Sam Ortiz,sam.ortiz@pebble.example,Founder,Agency,8,outbound
+Harbor Clinic,harborclinic.example,Riley Chen,riley.chen@harborclinic.example,Office Manager,Healthcare,40,partner
+Kindred Bank,kindredbank.example,Morgan Lee,morgan.lee@kindredbank.example,Procurement Lead,Finance,900,event
+Personal Desk,gmail.example,Pat Kim,pat.kim@gmail.example,Blogger,Media,1,import
