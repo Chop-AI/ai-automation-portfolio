@@ -1,0 +1,20 @@
+[
+  {
+    "source": "billing-sync",
+    "status": 429,
+    "message": "HTTP 429 retry-after 2 seconds",
+    "payload": { "op": "import" }
+  },
+  {
+    "source": "crm-push",
+    "status": 401,
+    "message": "HTTP 401 credential rejected",
+    "payload": { "op": "upsert" }
+  },
+  {
+    "source": "shipment-close",
+    "status": 504,
+    "message": "upstream timeout after 10s",
+    "payload": { "op": "close" }
+  }
+]
