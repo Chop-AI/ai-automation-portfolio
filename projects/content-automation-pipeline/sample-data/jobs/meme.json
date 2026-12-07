@@ -1,0 +1,11 @@
+{
+  "id": "demo-meme-001",
+  "channel": "meme",
+  "title": "Monday standup, four cuts",
+  "clips": [
+    { "id": "c1", "duration_sec": 8, "label": "camera on, nobody talks" },
+    { "id": "c2", "duration_sec": 11, "label": "the status update loops" },
+    { "id": "c3", "duration_sec": 9, "label": "someone shares the wrong screen" },
+    { "id": "c4", "duration_sec": 8, "label": "the meeting ends on the same slide" }
+  ]
+}

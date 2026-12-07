@@ -1,0 +1,28 @@
+{
+  "workers": [
+    {
+      "name": "narrative-pipeline",
+      "lane": "content",
+      "heartbeat_offset_minutes": 2,
+      "last_error": null,
+      "queue_depth": 2,
+      "log_tail": ["accepted demo-narrative-001", "manifest written"]
+    },
+    {
+      "name": "marketplace-sync",
+      "lane": "integration",
+      "heartbeat_offset_minutes": 40,
+      "last_error": null,
+      "queue_depth": 0,
+      "log_tail": ["last pass matched the cabinet", "north hub read only"]
+    },
+    {
+      "name": "webhook-ingest",
+      "lane": "support",
+      "heartbeat_offset_minutes": 1,
+      "last_error": "upstream HTTP 429",
+      "queue_depth": 4,
+      "log_tail": ["signature accepted", "classified rate_limit"]
+    }
+  ]
+}

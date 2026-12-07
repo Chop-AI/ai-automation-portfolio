@@ -1,0 +1,12 @@
+{
+  "id": "demo-story-001",
+  "channel": "story",
+  "title": "The spare key",
+  "segments": [
+    { "start_sec": 0, "end_sec": 18, "text": "I hid a spare key inside a book nobody in the house would open." },
+    { "start_sec": 18, "end_sec": 40, "text": "Three weeks later the book was on the kitchen table, still closed." },
+    { "start_sec": 40, "end_sec": 68, "text": "The key was gone and a note said the plant had needed water." },
+    { "start_sec": 68, "end_sec": 96, "text": "The rest of the story explains who had been visiting." },
+    { "start_sec": 96, "end_sec": 120, "text": "I stopped hiding keys in books after that." }
+  ]
+}
