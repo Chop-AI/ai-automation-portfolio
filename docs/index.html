@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamerlan Khapaev — Live AI Automation & Product Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">TK</span>
+        <div>
+          <strong>Tamerlan Khapaev</strong>
+          <small id="brand-sub">AI Product Builder & Automation Systems</small>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a class="nav-pill" href="https://chop-ai.github.io/sellerkit/" target="_blank" rel="noopener">SellerKit Live</a>
+        <a class="nav-pill" href="https://chop-ai.github.io/novaskill-sales-dashboard/" target="_blank" rel="noopener">NovaSkill Report</a>
+        <a class="nav-pill nav-pill--gh" href="https://github.com/Chop-AI/ai-automation-portfolio" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Interactive No-Install Showcase · 7 Systems</span>
+        <h1>Интерактивное демо проектов без установки и ключей</h1>
+        <p>
+          Все 7 систем из репозитория <code>Chop-AI/ai-automation-portfolio</code> собраны в единую браузерную песочницу на реальных тестовых данных из папки <code>sample-data/</code>: можно кликать сценарии, менять пороги, проверять QA-гейты и инспектировать ответы.
+        </p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span>7</span>
+          <small>прикладных систем (GTM, RAG, Ops, Sync, Media, YouTube)</small>
+        </div>
+        <div class="stat-card">
+          <span>Zod / Pydantic</span>
+          <small>строгая валидация схем и детерминированный код</small>
+        </div>
+        <div class="stat-card">
+          <span>100 % Browser</span>
+          <small>визуальная проверка всех сценариев прямо здесь</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <aside class="sidebar" aria-label="Выбор проекта">
+        <div class="sidebar-title">Проекты репозитория</div>
+        <div class="project-tabs" id="project-tabs" role="tablist"></div>
+        <div class="sidebar-card">
+          <strong>Связанные живые продукты</strong>
+          <a href="https://chop-ai.github.io/sellerkit/" target="_blank" rel="noopener">
+            SellerKit — калькуляторы WB/Ozon/YM (Web + TG) ↗
+          </a>
+          <a href="https://chop-ai.github.io/novaskill-sales-dashboard/" target="_blank" rel="noopener">
+            NovaSkill — интерактивный дашборд отдела продаж ↗
+          </a>
+        </div>
+      </aside>
+
+      <section class="stage" id="project-stage" aria-live="polite"></section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Tamerlan Khapaev · Telegram: <a href="https://t.me/ufpng" target="_blank" rel="noopener">@ufpng</a> · Email: tamerlanhapaev08@gmail.com</span>
+      <a href="https://github.com/Chop-AI/ai-automation-portfolio" target="_blank" rel="noopener">Исходный код и автотесты на GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
