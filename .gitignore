@@ -18,3 +18,4 @@ Thumbs.db
 **/*.db-wal
 **/*.db-shm
 **/out/
+**/reports/

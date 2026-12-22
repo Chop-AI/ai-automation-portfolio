@@ -1,0 +1,5 @@
+Title: Fast Montage Clip 01
+Channel: ChannelGamma
+Description:
+Quick daily clip from the volume publishing line.
+Tags: montage, daily, clip

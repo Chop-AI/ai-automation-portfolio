@@ -1,0 +1,46 @@
+{
+  "markets": {
+    "Германия": {"language": "de", "hl": "de", "gl": "DE", "language_name": "немецкий"},
+    "Польша": {"language": "pl", "hl": "pl", "gl": "PL", "language_name": "польский"},
+    "Франция": {"language": "fr", "hl": "fr", "gl": "FR", "language_name": "французский"},
+    "Испания": {"language": "es", "hl": "es", "gl": "ES", "language_name": "испанский"}
+  },
+  "search": {
+    "query_count_min": 2,
+    "query_count_max": 4,
+    "results_per_query": 24,
+    "scroll_passes": 8,
+    "channel_scan_videos": 20,
+    "channels_from_search": 40,
+    "similar_limit": 12,
+    "home_limit": 16,
+    "min_duration_sec": 480,
+    "max_duration_sec": 3600,
+    "max_age_days": 92
+  },
+  "channel": {
+    "last_videos": 5,
+    "subs_target_min": 30000,
+    "subs_target_max": 50000,
+    "subs_hard_max": 100000,
+    "subs_soft_min": 10000,
+    "subs_around_min": 15000,
+    "subs_around_max": 25000
+  },
+  "visual": {
+    "frames_per_segment": 3,
+    "segment_seconds": 70,
+    "slideshow_share_max": 0.33,
+    "watch_seconds": 40
+  },
+  "report": {
+    "channels_max": 20,
+    "subniche_min_channels": 2,
+    "relaxed_subniche_videos": 2,
+    "relaxed_thematic_videos": 3
+  },
+  "ai": {
+    "reasoning_effort": "low",
+    "timeout_sec": 120
+  }
+}

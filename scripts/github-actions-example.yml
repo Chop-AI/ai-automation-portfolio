@@ -39,6 +39,10 @@ jobs:
         working-directory: projects/content-automation-pipeline
       - run: python -m unittest discover -s tests -v
         working-directory: projects/pipeline-ops-dashboard
+      - run: python -m unittest discover -s tests -v
+        working-directory: projects/multi-channel-video-publisher
+      - run: pip install -r requirements.txt && python -m unittest discover -s tests -v
+        working-directory: projects/youtube-niche-research-agent
 
   security:
     runs-on: ubuntu-latest

@@ -8,8 +8,10 @@ Every project runs locally in demo mode. No paid API key, no client export, and 
 
 | Project | Business problem | Stack | What to look at | Folder |
 | --- | --- | --- | --- | --- |
+| YouTube niche research agent | Automate European YouTube niche & subniche discovery without manual channel spreadsheets | Python, Playwright, Vision LLM, openpyxl | Localized queries, parallel HTTP prefetch, 9-frame visual QA, single-tab watch training, semantic clustering, 4-sheet Excel report | [projects/youtube-niche-research-agent](projects/youtube-niche-research-agent) |
 | Marketplace inventory sync | Stop hand-editing a seller cabinet and stop zeroing stock when the warehouse file is bad | TypeScript, SQLite, HTTP | CSV validation, conditional batches, 429 retry, 400 split, traceability codes, status page | [projects/marketplace-inventory-sync](projects/marketplace-inventory-sync) |
 | Content automation pipeline | Turn three short-form lines into one plan → QA → render → queue path | Python, SQLite | Structured plans, channel rules, retries, fingerprint dedupe, mock render | [projects/content-automation-pipeline](projects/content-automation-pipeline) |
+| Multi-channel video publisher | Pace scheduled multi-channel uploads without duplicate posts or broken episode pairs | Python | Slot quotas, short+long package pairing, metadata caps, idempotent done markers, error isolation, archiving | [projects/multi-channel-video-publisher](projects/multi-channel-video-publisher) |
 | Pipeline ops dashboard | See which worker is healthy, stalled, or already in error | Python, local HTTP | Heartbeat rules, log masking, filters | [projects/pipeline-ops-dashboard](projects/pipeline-ops-dashboard) |
 | GTM lead enrichment | Score a lead list and hold the first email until a person approves it | TypeScript, Zod, SQLite | ICP score, schema retries, webhook auth, review UI | [projects/ai-gtm-lead-enrichment-pipeline](projects/ai-gtm-lead-enrichment-pipeline) |
 | Webhook triage and RAG support | Classify integration failures and answer from a runbook with sources | TypeScript, SQLite, BM25 | HMAC, incident classes, cited answers, dashboard | [projects/api-webhook-triage-and-rag-support](projects/api-webhook-triage-and-rag-support) |
@@ -21,6 +23,19 @@ The inventory sync is the shareable form of an FBS stock service: same ideas (di
 ## Quick start
 
 Clone the repo, then run one project. Each folder has its own tests.
+
+```bash
+cd projects/youtube-niche-research-agent
+pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python scripts/demo.py
+```
+
+```bash
+cd projects/multi-channel-video-publisher
+python -m unittest discover -s tests -v
+python -m publisher demo
+```
 
 ```bash
 cd projects/marketplace-inventory-sync

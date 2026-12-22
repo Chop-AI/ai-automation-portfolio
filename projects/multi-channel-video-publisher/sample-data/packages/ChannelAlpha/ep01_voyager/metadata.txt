@@ -1,0 +1,7 @@
+Title: How the 1977 Voyager Golden Record Still Works Today
+Channel: ChannelAlpha
+Description:
+A concise breakdown of how engineers encoded audio and images onto gold-plated copper.
+Line two stays preserved.
+Tags: voyager, space history, engineering, golden record, voyager
+Hashtags: #space #engineering

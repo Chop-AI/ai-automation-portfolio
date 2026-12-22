@@ -1,0 +1,6 @@
+Title: Inside Submarine Internet Cables
+Channel: ChannelBeta
+Description:
+Short visual explainer on undersea fiber-optic repeaters.
+Tags: internet, fiber, tech
+Hashtags: #tech

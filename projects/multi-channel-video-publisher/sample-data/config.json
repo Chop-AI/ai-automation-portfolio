@@ -1,0 +1,27 @@
+{
+  "default_privacy": "public",
+  "default_category_id": "22",
+  "schedule": {
+    "nightly": {
+      "enabled": true,
+      "privacy": "public",
+      "channels": ["ChannelAlpha", "ChannelBeta"],
+      "per_channel": {"short": 1, "long": 1},
+      "per_channel_overrides": {
+        "ChannelBeta": {"short": 1, "long": 0}
+      }
+    },
+    "volume": {
+      "enabled": true,
+      "privacy": "public",
+      "channels": ["ChannelGamma"],
+      "per_channel": {"short": 2, "long": 0}
+    },
+    "paused_slot": {
+      "enabled": false,
+      "privacy": "unlisted",
+      "channels": ["ChannelAlpha"],
+      "per_channel": {"short": 1, "long": 0}
+    }
+  }
+}

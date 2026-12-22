@@ -1,0 +1,5 @@
+Title: Fast Montage Clip 02
+Channel: ChannelGamma
+Description:
+Second clip picked by the volume slot quota.
+Tags: montage, daily, highlight
