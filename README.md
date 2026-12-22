@@ -1,5 +1,9 @@
 # Tamerlan Khapaev — AI Automation, Integrations & Internal Tools
 
+
+> **Live Interactive Demo (no install required):** [https://chop-ai.github.io/ai-automation-portfolio/](https://chop-ai.github.io/ai-automation-portfolio/)  
+> All 7 systems can be tested directly in the browser on real sample datasets without running code locally.
+
 Portfolio of small, runnable systems for the work I want to keep doing: LLM workflows with a schema and a human gate, API integrations that survive rate limits, and internal tools that make failures diagnosable.
 
 Every project runs locally in demo mode. No paid API key, no client export, and no production token is required.
